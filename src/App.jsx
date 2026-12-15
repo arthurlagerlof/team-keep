@@ -263,7 +263,7 @@ export default function App() {
             </p>
             <a
               className="keep-cta is-visible"
-              href="https://complee.netlify.app"
+              href="https://complee.app"
               target="_blank"
               rel="noreferrer"
             >
